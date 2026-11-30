@@ -1,16 +1,16 @@
 {
   "stationId": "IDALMI6",
   "source": "Weather Underground PWS",
-  "observedAt": "2026-11-30T15:32:04Z",
-  "temp": 7.6,
-  "humidity": 61.0,
+  "observedAt": "2026-11-30T15:42:04Z",
+  "temp": 7.2,
+  "humidity": 63.0,
   "pressure": 1020.66,
-  "windSpeed": 3.2,
-  "windGust": 3.2,
+  "windSpeed": 7.9,
+  "windGust": 8.5,
   "winddir": 192.0,
   "precipTotal": 0.0,
   "precipRate": 0.0,
   "uv": 0.0,
-  "solarRadiation": 6.3,
-  "dewpt": 0.4
+  "solarRadiation": 3.0,
+  "dewpt": 0.5
 }
