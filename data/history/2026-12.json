@@ -11582,5 +11582,21 @@
     "uv": 0.0,
     "solarRadiation": 0.0,
     "dewpt": 4.4
+  },
+  {
+    "stationId": "IDALMI6",
+    "source": "Weather Underground PWS",
+    "observedAt": "2026-12-31T05:02:41Z",
+    "temp": 4.5,
+    "humidity": 99.0,
+    "pressure": 1002.71,
+    "windSpeed": 2.4,
+    "windGust": 2.4,
+    "winddir": 294.0,
+    "precipTotal": 11.18,
+    "precipRate": 2.39,
+    "uv": 0.0,
+    "solarRadiation": 0.0,
+    "dewpt": 4.3
   }
 ]
